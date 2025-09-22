@@ -1,0 +1,14 @@
+{
+  "name": "remind-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd frontend && yarn start",
+    "build": "cd frontend && yarn build",
+    "start": "cd backend && python server.py",
+    "install-all": "cd frontend && yarn install && cd ../backend && pip install -r requirements.txt"
+  },
+  "description": "ReMIND - AI-Powered Alzheimer's Assistant",
+  "keywords": ["alzheimer", "ai", "healthcare", "pwa", "voice-assistant"],
+  "author": "ReMIND Team",
+  "license": "MIT"
+}
